@@ -1,0 +1,9 @@
+ 
+ 
+Flask
+openai-whisper
+jiwer
+numpy
+torch
+ffmpeg-python
+flask-cors

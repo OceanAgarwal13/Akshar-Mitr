@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Flask logs & uploads
+logs/
+uploads/
+
+# Node / React
+client/node_modules/
+client/build/
+client/.env
+
+# General
+*.log
+.DS_Store
+.env
